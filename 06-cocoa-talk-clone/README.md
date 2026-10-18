@@ -13,6 +13,7 @@ https://heroicons.com/
 https://fontawesome.com/
 
 아이콘 사이즈 이런식으로 뒤에 입력 fa-lg
+https://docs.fontawesome.com/web/style/size
 lg
 xl
 2x

@@ -1,9 +1,21 @@
 .nav{
+    /*내가 원하는 곳에 계속 유지하려면*/
+    position: fixed;
+    bottom: 0;
+    width: 100%;
     background-color: #f9f9fa;;
-    padding: 20px 4px;
+    padding: 20px 50px; 
+    /*이거 입력전엔 아이콘이 패딩으로 인해 안보엿음*/
+    /*그 이유는 6.12강의*/
+    box-sizing: border-box;
+    border-top: 1px solid rgba(121,121,121,0.3);
 }
 
 .nav__list{
     display: flex;
     justify-content: space-between;/*균형있게 벌러짐*/
+}
+ 
+.nav__link{
+    color: #2e363e;
 }
